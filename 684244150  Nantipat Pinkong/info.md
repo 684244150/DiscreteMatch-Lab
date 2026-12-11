@@ -1,4 +1,4 @@
-# Discrete Mathematics
+# Discrete Mathematics Lab.
 
 1.  Lab1 : Lab1 Propositional Logic Testing
 >  ให้เขียนโปรแกรมทดสอบ Logic ในตำราเรียนทุกประเภท
