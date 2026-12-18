@@ -1,4 +1,3 @@
-// Lab 2-2: Functions, sequences, summations and matrices (C++17)
 #include <iostream>
 #include <vector>
 #include <set>
